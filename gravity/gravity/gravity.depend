@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1755347512 source:c:\users\usman\documents\code block codes\glfw\gravity\gravity\main.cpp
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<glm/gtc/type_ptr.hpp>
+	<vector>
+	<iostream>
+

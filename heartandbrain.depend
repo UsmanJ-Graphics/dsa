@@ -1,0 +1,77 @@
+# depslib dependency file v1.0
+1759460603 source:d:\heart and brain\heartandbrain\main.cpp
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<iostream>
+	<cmath>
+	<vector>
+	<string>
+	<thread>
+	<chrono>
+	"stb_easy_font.h"
+	<GL/glew.h>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+	<GLFW/glfw3.h>
+	<cmath>
+	<iostream>
+
+1759412180 d:\heart and brain\heartandbrain\stb_easy_font.h
+	<stdlib.h>
+	<math.h>
+
+1764720754 source:d:\solar system\main.cpp
+	<GL/glew.h>
+	<GL/glut.h>
+	<algorithm>
+	<cmath>
+	<cstdlib>
+	<ctime>
+	<iomanip>
+	<iostream>
+	<map>
+	<sstream>
+	<string>
+	<vector>
+	<windows.h>
+	"stb_image.h"
+
+1764718615 d:\solar system\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1764723565 source:d:\dsa\main.cpp
+	<GL/glew.h>
+	<GL/glut.h>
+	<algorithm>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<ctime>
+	<deque>
+	<iomanip>
+	<iostream>
+	<list>
+	<mmsystem.h>
+	<sstream>
+	<string>
+	<vector>
+	<windows.h>
+
