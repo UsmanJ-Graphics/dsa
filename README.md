@@ -1,45 +1,52 @@
-# C++ OpenGL Data Structures & Algorithms Visualizer
+<p align="center"><img src="assets/banner.svg" alt="DSA Visualizer" width="100%"></p>
 
-This project is an interactive Data Structures and Algorithms (DSA) visualizer built in C++ using the OpenGL (FreeGLUT/GLEW) library. It uses smooth node animations and audio feedback to provide visually appealing and informative real-time visualizations.
+# DSA Visualizer
+
+**An interactive C++/OpenGL visualizer for data structures and sorting algorithms — animated nodes and synthesized audio feedback.**
+
+![C++](https://img.shields.io/badge/C%2B%2B-informational?style=flat-square) ![OpenGL](https://img.shields.io/badge/OpenGL-informational?style=flat-square) ![FreeGLUT](https://img.shields.io/badge/FreeGLUT-informational?style=flat-square) ![GLEW](https://img.shields.io/badge/GLEW-informational?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-informational?style=flat-square)
+
+## Overview
+
+Built for a class presentation, this visualizer animates core data structures and sorting algorithms in real time, with smooth node movement and synthesized WAV audio cues on insert/remove/compare/swap. A screen recording of it running is included in the repository (`29.04.2026_12.09.40_REC.mp4`).
 
 ## Features
 
-- **Interactive Visualizations:** Watch real-time graphical representations of data structures.
-- **Audio System:** Real-time audio cues through a built-in synthesized WAV system when data is inserted, removed, or manipulated.
-- **Data Structures Included:**
-  - **Array** (With searching and step-by-step sorting capabilities)
-  - **Stack** (LIFO)
-  - **Queues:** Simple Queue, Circular Queue, Priority Queue, and Double-Ended Queue (Deque)
-  - **Linked Lists:** Singly, Doubly, and Circular Linked Lists
-- **Sorting Algorithms:** Supported on the visual Arrays, illustrating stepping through arrays with highlights for comparing and swapping:
-  - Bubble Sort
-  - Selection Sort
-  - Insertion Sort
-  - Merge Sort
-  - Quick Sort
+- **Data structures** — array (with search + step-by-step sorting), stack, simple/circular/priority queues, deque, singly/doubly/circular linked lists.
+- **Sorting** — bubble, selection, insertion, merge and quick sort, stepped through with compare/swap highlights.
+- **Audio system** — real-time synthesized tones via Windows `mmsystem` for operations and sort events.
+- **Animation** — smooth node transitions instead of instant jumps.
 
-## Requirements
+## Demo preview
 
-- **C++ Compiler** (C++11 or higher)
-- **OpenGL Libraries:** Ensure `FreeGLUT` / `GLUT` and `GLEW` are installed.
-- **Windows Environment:** Uses `<mmsystem.h>` for real-time audio generation.
+![Demo preview](assets/demo.svg)
 
-## Building and Running
+*Animated preview illustrating the project's visuals (not a screen capture). Replace with a real capture when available.*
 
-### Using Code::Blocks
-1. Open the project file `heartandbrain.cbp` in the Code::Blocks IDE.
-2. Ensure that your IDE's linker settings include the OpenGL `freeglut` and `glew` libraries, as well as the Windows Audio library (`winmm`).
-3. Press **Build and Run** (or `F9`).
+## Tech stack
 
-### General Compilation (MinGW / GCC)
-To compile from the command line, run:
-```sh
-g++ src/main.cpp -o dsa_visualizer.exe -lfreeglut -lglew32 -lopengl32 -lwinmm
+- C++
+- OpenGL
+- FreeGLUT
+- GLEW
+- Algorithms
+
+## Build & run
+
+Windows + Code::Blocks: open `heartandbrain.cbp`, ensure the linker includes FreeGLUT/GLEW and `winmm`, then build and run. Requires a C++11-or-newer compiler and OpenGL libraries.
+
+## Project structure
+
+```text
+main.cpp      application + visualizations + audio
+include/ lib/ GLFW/GLAD headers and libraries
+res/          resources
 ```
-*(Ensure that include directories and libraries for GLEW and GLUT are correctly set)*.
 
-## How to use
-Once executed, the application presents a graphical UI.
-- Use the menu interface to select a data structure.
-- Use your keyboard to prompt data insertion, deletion, and searching.
-- For Arrays, you can trigger individual sorting operations to visually follow the algorithmic steps.
+## Status
+
+Complete coursework/presentation project. Animated demo preview is an illustrative preview; the included MP4 is a real recording.
+
+---
+
+Built by [Usman Javed](https://github.com/UsmanJ-Graphics) · Graphics programmer & systems developer
