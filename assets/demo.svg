@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Sorting visualizer demo preview">
+<title>Sorting visualizer — demo preview (animated illustration, not a screen capture)</title>
+<style>@keyframes hi{0%,100%{fill:#ffc846}50%{fill:#ff785a}}@keyframes swapA{0%,40%{transform:translateX(0)}55%,90%{transform:translateX(64px)}100%{transform:translateX(0)}}@keyframes swapB{0%,40%{transform:translateX(0)}55%,90%{transform:translateX(-64px)}100%{transform:translateX(0)}}.hi{animation:hi 2s ease-in-out infinite}.sa{animation:swapA 2s ease-in-out infinite}.sb{animation:swapB 2s ease-in-out infinite}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#ffc846" stop-opacity=".32"/><stop offset="1" stop-color="#ffc846" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<rect width="640" height="360" fill="url(#grid)"/>
+<circle cx="530" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="530" cy="80" r="230" fill="none" stroke="#ffc846" stroke-opacity=".35" stroke-width="2"/>
+<text x="320" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Sorting visualizer — demo preview</text><g><rect x="70" y="160" width="44" height="160" rx="6" fill="#ffc846"/><text x="92" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text></g><g><rect x="134" y="256" width="44" height="64" rx="6" fill="#ffc846"/><text x="156" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text></g><g class="sa"><rect class="hi" x="198" y="64" width="44" height="256" rx="6" fill="#ffc846"/><text x="220" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">8</text></g><g class="sb"><rect class="hi" x="262" y="224" width="44" height="96" rx="6" fill="#ffc846"/><text x="284" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text></g><g><rect x="326" y="96" width="44" height="224" rx="6" fill="#ffc846"/><text x="348" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">7</text></g><g><rect x="390" y="192" width="44" height="128" rx="6" fill="#ffc846"/><text x="412" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text></g><g><rect x="454" y="128" width="44" height="192" rx="6" fill="#ffc846"/><text x="476" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">6</text></g><g><rect x="518" y="288" width="44" height="32" rx="6" fill="#ffc846"/><text x="540" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text></g></svg>
